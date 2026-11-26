@@ -1,6 +1,6 @@
 {
   "name": "vidcrawl",
-  "displayName": "VidCrawl",
+  "displayName": "VidCrawl: Watch & Transcribe Videos",
   "version": "1.0.0",
   "description": "Understand public videos from YouTube, TikTok, Instagram, and X: timestamped transcripts, what is on screen, and answers with citations.",
   "author": {
