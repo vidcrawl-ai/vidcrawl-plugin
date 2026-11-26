@@ -9,7 +9,7 @@
     "url": "https://vidcrawl.com"
   },
   "homepage": "https://vidcrawl.com/docs/connector",
-  "repository": "https://github.com/arcolabs/vidcrawl-plugin",
+  "repository": "https://github.com/vidcrawl-ai/vidcrawl-plugin",
   "license": "MIT",
   "keywords": [
     "video",
