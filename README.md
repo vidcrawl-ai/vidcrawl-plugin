@@ -32,7 +32,7 @@ The plugin runs no code on your machine. It has no hooks, scripts, or local serv
 
 Its tools call one remote server, `https://vidcrawl.com/mcp/connector`, operated by Arcolabs. A tool call sends the arguments Claude chooses for that call (the video link, timestamps, a search query, or your question about a video) and the access token issued when you signed in, which identifies your VidCrawl account. VidCrawl then reads the public video and returns its transcript, metadata, and frames.
 
-The plugin does not read your files, your conversation history, or Claude's memory. Requests are tied to the VidCrawl account you signed in with. Reading videos, getting frames, live searches, and analyses count against that account's usage allowance; checking your usage and searching videos VidCrawl has already read do not.
+The plugin does not read your files, your conversation history, or Claude's memory. Requests are tied to the VidCrawl account you signed in with. Reading videos, getting frames, live searches, and analyses count against that account's usage allowance; checking your usage and searching videos VidCrawl has already read do not, unless you also ask it to read each result in full.
 
 VidCrawl is an independent service. It is not affiliated with YouTube, TikTok, Instagram, or X, and it reads publicly available videos only.
 
