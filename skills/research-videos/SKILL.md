@@ -1,6 +1,6 @@
 ---
 name: research-videos
-description: Research a topic across several videos and report what they say, with sources and timestamps. Use when the user asks to find videos about something, compare how different creators or channels cover a topic, or collect evidence from video content.
+description: "Research a topic across several videos and report what they say, with sources and timestamps. Use when the user asks to find videos about something, compare how different creators or channels cover a topic, or collect evidence from video content."
 ---
 
 # Research a topic across videos

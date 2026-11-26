@@ -1,6 +1,6 @@
 ---
 name: summarize-video
-description: Summarize a video from a link with timestamped key points and exact quotes. Use when the user shares a YouTube, TikTok, Instagram, or X video URL and asks what it says, for a summary, notes, takeaways, chapters, or quotes.
+description: "Summarize a video from a link with timestamped key points and exact quotes. Use when the user shares a YouTube, TikTok, Instagram, or X video URL and asks what it says, for a summary, notes, takeaways, chapters, or quotes."
 ---
 
 # Summarize a video

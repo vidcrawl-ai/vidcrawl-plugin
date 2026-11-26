@@ -1,6 +1,6 @@
 ---
 name: watch-video
-description: Look at what is shown on screen in a video: slides, code, charts, products, on-screen text, or a specific moment. Use when the user asks what a video shows, what a slide or screen says, what happens at a timestamp, or wants details the transcript alone cannot give.
+description: "Look at what is shown on screen in a video: slides, code, charts, products, on-screen text, or a specific moment. Use when the user asks what a video shows, what a slide or screen says, what happens at a timestamp, or wants details the transcript alone cannot give."
 ---
 
 # See what is on screen

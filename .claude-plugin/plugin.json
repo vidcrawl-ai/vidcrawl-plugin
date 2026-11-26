@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Understand public videos from YouTube, TikTok, Instagram, and X: timestamped transcripts, what is on screen, and answers with citations.",
   "author": {
-    "name": "Arcolabs",
+    "name": "VidCrawl",
     "email": "support@vidcrawl.com",
     "url": "https://vidcrawl.com"
   },
@@ -23,10 +23,5 @@
   "documentationUrl": "https://vidcrawl.com/docs/connector",
   "supportUrl": "mailto:support@vidcrawl.com",
   "privacyPolicyUrl": "https://vidcrawl.com/privacy",
-  "termsOfServiceUrl": "https://vidcrawl.com/terms",
-  "network": {
-    "hosts": [
-      "vidcrawl.com"
-    ]
-  }
+  "termsOfServiceUrl": "https://vidcrawl.com/terms"
 }

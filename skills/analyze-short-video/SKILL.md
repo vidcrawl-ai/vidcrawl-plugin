@@ -1,6 +1,6 @@
 ---
 name: analyze-short-video
-description: Break down a short-form video such as a TikTok, Instagram Reel, or YouTube Short: hook, structure, on-screen text, pacing, and call to action. Use when the user asks why a short video works, wants a script or shot breakdown, or is studying a competitor ad or creator.
+description: "Break down a short-form video such as a TikTok, Instagram Reel, or YouTube Short: hook, structure, on-screen text, pacing, and call to action. Use when the user asks why a short video works, wants a script or shot breakdown, or is studying a competitor ad or creator."
 ---
 
 # Break down a short-form video
