@@ -1,6 +1,6 @@
 # VidCrawl
 
-VidCrawl lets Claude and Google Antigravity understand public videos. Paste a link from YouTube, TikTok, Instagram, or X and ask what the video says, what it shows, or how several videos compare.
+VidCrawl lets Claude, Cursor, and Google Antigravity understand public videos. Paste a link from YouTube, TikTok, Instagram, or X and ask what the video says, what it shows, or how several videos compare.
 
 ## What you can ask
 
@@ -23,6 +23,7 @@ VidCrawl lets Claude and Google Antigravity understand public videos. Paste a li
 
 1. Install the plugin.
    - Claude: install VidCrawl from the plugin directory.
+   - Cursor: install VidCrawl from the Cursor Marketplace.
    - Antigravity: run `agy plugin install https://github.com/vidcrawl-ai/vidcrawl-plugin`.
 2. When the assistant first uses a VidCrawl tool, sign in to your VidCrawl account in the window that opens and select **Allow**. You can create an account on that page.
 

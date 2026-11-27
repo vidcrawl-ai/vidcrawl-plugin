@@ -1,0 +1,25 @@
+{
+  "name": "vidcrawl",
+  "displayName": "VidCrawl",
+  "version": "1.0.0",
+  "description": "Understand public videos from YouTube, TikTok, Instagram, and X: timestamped transcripts, on-screen frames, video search, and cited answers.",
+  "author": {
+    "name": "VidCrawl",
+    "email": "support@vidcrawl.com",
+    "url": "https://vidcrawl.com"
+  },
+  "homepage": "https://vidcrawl.com/docs/connector",
+  "repository": "https://github.com/vidcrawl-ai/vidcrawl-plugin",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "transcript",
+    "youtube",
+    "tiktok",
+    "instagram",
+    "summary",
+    "research"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": "./.cursor-plugin/mcp.json"
+}
