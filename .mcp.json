@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "vidcrawl": {
-      "type": "http",
-      "url": "https://vidcrawl.com/mcp/connector"
-    }
-  }
-}

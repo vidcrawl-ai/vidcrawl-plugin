@@ -1,6 +1,6 @@
 # VidCrawl
 
-VidCrawl lets Claude understand public videos. Paste a link from YouTube, TikTok, Instagram, or X and ask what the video says, what it shows, or how several videos compare.
+VidCrawl lets Claude and Google Antigravity understand public videos. Paste a link from YouTube, TikTok, Instagram, or X and ask what the video says, what it shows, or how several videos compare.
 
 ## What you can ask
 
@@ -22,7 +22,9 @@ VidCrawl lets Claude understand public videos. Paste a link from YouTube, TikTok
 ## Setup
 
 1. Install the plugin.
-2. When Claude first uses a VidCrawl tool, sign in to your VidCrawl account in the window that opens and select **Allow**. You can create an account on that page.
+   - Claude: install VidCrawl from the plugin directory.
+   - Antigravity: run `agy plugin install https://github.com/vidcrawl-ai/vidcrawl-plugin`.
+2. When the assistant first uses a VidCrawl tool, sign in to your VidCrawl account in the window that opens and select **Allow**. You can create an account on that page.
 
 Documentation: https://vidcrawl.com/docs/connector
 
@@ -30,9 +32,9 @@ Documentation: https://vidcrawl.com/docs/connector
 
 The plugin runs no code on your machine. It has no hooks, scripts, or local servers.
 
-Its tools call one remote server, `https://vidcrawl.com/mcp/connector`, operated by Arcolabs. A tool call sends the arguments Claude chooses for that call (the video link, timestamps, a search query, or your question about a video) and the access token issued when you signed in, which identifies your VidCrawl account. VidCrawl then reads the public video and returns its transcript, metadata, and frames.
+Its tools call one remote server, `https://vidcrawl.com/mcp/connector`, operated by Arcolabs. A tool call sends the arguments the assistant chooses for that call (the video link, timestamps, a search query, or your question about a video) and the access token issued when you signed in, which identifies your VidCrawl account. VidCrawl then reads the public video and returns its transcript, metadata, and frames.
 
-The plugin does not read your files, your conversation history, or Claude's memory. Requests are tied to the VidCrawl account you signed in with. Reading videos, getting frames, live searches, and analyses count against that account's usage allowance; checking your usage and searching videos VidCrawl has already read do not, unless you also ask it to read each result in full.
+The plugin does not read your files, your conversation history, or the assistant's memory. Requests are tied to the VidCrawl account you signed in with. Reading videos, getting frames, live searches, and analyses count against that account's usage allowance; checking your usage and searching videos VidCrawl has already read do not, unless you also ask it to read each result in full.
 
 VidCrawl is an independent service. It is not affiliated with YouTube, TikTok, Instagram, or X, and it reads publicly available videos only.
 

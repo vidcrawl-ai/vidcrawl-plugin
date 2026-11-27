@@ -23,5 +23,11 @@
   "documentationUrl": "https://vidcrawl.com/docs/connector",
   "supportUrl": "mailto:support@vidcrawl.com",
   "privacyPolicyUrl": "https://vidcrawl.com/privacy",
-  "termsOfServiceUrl": "https://vidcrawl.com/terms"
+  "termsOfServiceUrl": "https://vidcrawl.com/terms",
+  "mcpServers": {
+    "vidcrawl": {
+      "type": "http",
+      "url": "https://vidcrawl.com/mcp/connector"
+    }
+  }
 }

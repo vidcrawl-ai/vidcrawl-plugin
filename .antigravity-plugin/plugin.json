@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "vidcrawl",
+  "displayName": "VidCrawl",
+  "version": "1.0.0",
+  "description": "Understand public videos from YouTube, TikTok, Instagram, and X: timestamped transcripts, on-screen frames, video search, and cited answers.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Summarize this video with timestamps: <paste a link>",
+    "What is shown on screen at 5:00 in this video? <paste a link>",
+    "Find three videos about how bees make honey and compare them."
+  ],
+  "author": {
+    "name": "VidCrawl",
+    "url": "https://vidcrawl.com"
+  },
+  "homepage": "https://vidcrawl.com/docs/connector",
+  "repository": "https://github.com/vidcrawl-ai/vidcrawl-plugin",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "transcript",
+    "youtube",
+    "tiktok",
+    "instagram",
+    "summary",
+    "research"
+  ]
+}
